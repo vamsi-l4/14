@@ -140,7 +140,7 @@ function Building({ position, height, message, index }) {
         <lineBasicMaterial attach="material" color="#ff1493" linewidth={2} />
       </lineSegments>
       
-      {/* Memory Screen */}
+      {/* Memory Screen with Text Texture */}
       <mesh 
         ref={screenRef}
         position={[0, height * 0.3, depth / 2 + 0.01]}
@@ -155,32 +155,6 @@ function Building({ position, height, message, index }) {
           opacity={0.9}
         />
       </mesh>
-      
-      {/* Date Text */}
-      <Text
-        position={[0, height * 0.42, depth / 2 + 0.1]}
-        fontSize={0.25}
-        color="#ffffff"
-        anchorX="center"
-        anchorY="middle"
-        font="https://fonts.gstatic.com/s/playfairdisplay/v30/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQZNLo_U2r.woff"
-      >
-        {message.date}
-      </Text>
-      
-      {/* Sorry Message */}
-      <Text
-        position={[0, height * 0.3, depth / 2 + 0.1]}
-        fontSize={0.35}
-        color="#ffffff"
-        anchorX="center"
-        anchorY="middle"
-        maxWidth={width * 0.7}
-        textAlign="center"
-        font="https://fonts.gstatic.com/s/playfairdisplay/v30/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQZNLo_U2r.woff"
-      >
-        {message.text}
-      </Text>
       
       {/* Couple Silhouette (simplified) */}
       <group position={[0, height * 0.15, depth / 2 + 0.1]}>
