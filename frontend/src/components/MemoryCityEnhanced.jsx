@@ -366,7 +366,7 @@ function AnimatedCamera() {
   return null;
 }
 
-// Sky Gradient Background
+// Sky Gradient Background with Fog
 function SkyGradient() {
   const { scene } = useThree();
   
@@ -389,8 +389,12 @@ function SkyGradient() {
     
     scene.background = texture;
     
+    // Add fog
+    scene.fog = new THREE.Fog('#C7254E', 20, 80);
+    
     return () => {
       texture.dispose();
+      scene.fog = null;
     };
   }, [scene]);
   
