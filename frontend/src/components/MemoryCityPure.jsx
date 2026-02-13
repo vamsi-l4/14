@@ -334,7 +334,7 @@ export default function MemoryCityPure() {
   }, []);
 
   return (
-    <div data-testid=\"memory-city-canvas\" ref={containerRef} style={{ width: '100vw', height: '100vh', background: '#000', overflow: 'hidden' }}>
+    <div data-testid="memory-city-canvas" ref={containerRef} style={{ width: '100vw', height: '100vh', background: '#000', overflow: 'hidden' }}>
       <canvas ref={canvasRef} />
       
       {/* Memory City Text Overlays */}
