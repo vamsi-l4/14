@@ -447,11 +447,6 @@ export default function MemoryCity() {
             luminanceSmoothing={0.9}
             radius={0.8}
           />
-          <DepthOfField 
-            focusDistance={0.02} 
-            focalLength={0.05} 
-            bokehScale={3} 
-          />
           <Vignette eskil={false} offset={0.1} darkness={0.5} />
         </EffectComposer>
       </Canvas>
