@@ -420,9 +420,6 @@ function Scene() {
       />
       <pointLight position={[0, 20, 0]} intensity={2} color="#ff1493" distance={50} />
       
-      {/* Fog */}
-      <fog attach="fog" args={['#C7254E', 20, 80]} />
-      
       {/* Scene Elements */}
       <Angel />
       <CityGrid />
